@@ -1,0 +1,12 @@
+node_modules/
+additional\ files/
+.DS_Store
+*.pyc
+__pycache__/
+venv/
+.env
+db.sqlite3
+media/
+*.pkg
+*.mp4
+*.pdf
